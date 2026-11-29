@@ -2,8 +2,8 @@ function calcularIVA(precio, tipo = 21) {
     return precio * tipo / 100;
 }
 
-function precioFinal(precio) {
-    return precio + calcularIVA(precio);
+function precioFinal(precio, tipo = 21) {
+    return precio + calcularIVA(precio, tipo);
 }
 
 function aplicarDescuento(precio, descuento) {
