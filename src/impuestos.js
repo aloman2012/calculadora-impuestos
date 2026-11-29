@@ -1,5 +1,5 @@
 function calcularIVA(precio, tipo = 21) {
-    return precio * tipo / 100;
+    return Number((precio * tipo / 100).toFixed(2));
 }
 
 function precioFinal(precio, tipo = 21) {
