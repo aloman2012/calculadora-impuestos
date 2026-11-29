@@ -1,0 +1,15 @@
+{
+  "name": "calculadora-impuestos",
+  "version": "1.0.0",
+  "description": "Proyecto JavaScript para calcular el IVA, el precio final y aplicar descuentos.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jsdoc": "^4.0.5"
+  }
+}
