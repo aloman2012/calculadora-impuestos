@@ -11,3 +11,4 @@ function aplicarDescuento(precio, descuento) {
 }
 
 console.log(precioFinal(100));
+console.log(precioFinal(100, 10));
