@@ -10,5 +10,5 @@ function aplicarDescuento(precio, descuento) {
     return precio - precio * descuento / 100;
 }
 
-console.log(precioFinal(100));
+console.log(precioFinal(300));
 console.log(precioFinal(100, 10));
